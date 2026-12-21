@@ -1,0 +1,154 @@
+O ECO DA LUA     •     OS SINOS DE VÉSPERA
+
+Abra “O Eco da Lua.exe” com dois cliques e pressione Enter.
+Você pode jogar sem conexão com a internet.
+
+TELA INICIAL
+
+Clique em uma opção ou navegue com ↑ e ↓ e pressione Enter.
+Iniciar jogo começa a jornada normal com cinco corações.
+Configurações ajusta o volume e a qualidade gráfica.
+Controles mostra os comandos. Use Esc ou Voltar para fechar o painel.
+Modo Hardcore inicia o desafio imediatamente com um único coração.
+
+CONTROLES
+
+A e D ou setas           Andar
+Espaço, W ou ↑           Pular
+Mouse esquerdo           Golpear com a espada para o lado da mira, mesmo
+                         enquanto anda na direção oposta.
+Mouse direito            Mirar e soltar para atirar. Segure até a mira ficar
+                         turquesa para disparar uma flecha mais forte.
+E                        Conversar, ler uma inscrição ou atravessar um portal
+Esc                      Pausar, continuar ou voltar das configurações
+F11                      Alternar a tela cheia
+F3                       Mostrar ou ocultar os FPS durante a partida
+F6                       Alternar entre Automático, Leve, Médio e Alta
+M                        Ligar ou desligar o som
+Enter                    Começar, continuar ou tentar de novo
+
+Aproxime-se de um personagem ou da placa e pressione E. A partida fica
+pausada durante a conversa. Avance com E, Enter ou clique esquerdo.
+Esc fecha a conversa a qualquer momento.
+
+Na pausa, os sinos e cristais acesos mostram o que você já encontrou.
+Se voltar à tela de início ou fechar o jogo, a partida termina e o progresso
+é perdido.
+
+JANELA E TELA CHEIA
+
+Maximize a janela para usar a área disponível com a barra de título.
+F11 ocupa o monitor inteiro. Pressione F11 de novo para voltar ao modo anterior.
+O enquadramento acompanha o tamanho da janela. Telas largas mostram mais
+cenário nas laterais. Em outros formatos podem aparecer faixas para manter
+a imagem inteira e as proporções do jogo.
+
+CONFIGURAÇÕES
+
+Clique em Configurações na tela inicial ou na pausa. Ajuste o volume
+da música e dos efeitos arrastando a barra. A roda do mouse sobre a barra
+e as setas também funcionam. M silencia ou restaura o volume anterior.
+
+Gráficos
+  Automático   Ajusta a resolução interna conforme o desempenho do PC.
+  Leve         450p
+  Médio        540p
+  Alta         720p
+  A largura interna se ajusta ao formato da tela.
+
+MODO HARDCORE
+  Ative no título e comece a jornada com um único coração. Qualquer dano
+  ou queda encerra a tentativa. Enter recomeça na primeira fase, sem os
+  sinos e cristais anteriores. As chamas e os sinos não concedem vida.
+  Para mudar de modo, pressione Esc e clique em Tela de início.
+
+As preferências de som e imagem ficam salvas entre partidas.
+
+PISTAS PARA A JORNADA
+
+Se preferir descobrir o caminho por conta própria, pare por aqui.
+
+I     Bosque das Vigílias
+      Lyra conhece a estrada. Converse com ela e procure o primeiro sino.
+      A estrela dourada na barra de percurso mostra onde ele está.
+
+II    Aqueduto dos Afogados
+      Espere as barcas chegarem e observe o balanço das maças.
+      Os guardas baixam o escudo para atacar. Aproveite a abertura.
+
+III   Torre do Último Sino
+      Salte assim que o vidro rosa começar a rachar. As plataformas voltam
+      depois de alguns segundos. Use as que são de pedra para respirar.
+
+      Portão de Bronze   •   Mini-chefe
+      O Carcereiro lança o mangual e o puxa de volta. Use as plataformas
+      para se proteger. A passagem se abre assim que você o derrotar.
+
+IV    Cripta do Orvalho
+      Espere o elevador chegar ao alto para saltar até o segundo cristal.
+
+V     Jardim de Cinzas
+      Quando uma grelha brilhar em âmbar, espere o jato de fogo passar.
+
+VI    Passarela dos Astros
+      Atravesse o vidro sem parar. O oitavo sino fica antes da chama.
+      Acima do último elevador, converse com Elara. Quando ela oferecer
+      o cristal, selecione Receber para abrir a passagem para a batalha final.
+
+      Coroa do Eclipse   •   Chefe final
+      Observe as marcas vermelhas. Salte sobre a investida e a onda no chão.
+      Use o arco durante o voo. A espada destrói as bolas vermelhas e
+      devolve o orbe violeta ao guardião, causando três pontos de dano.
+      Saia da marca do mergulho e ataque assim que ele cair atordoado.
+      Na segunda metade da luta, fique fora das colunas de raios.
+
+SINOS E CRISTAIS
+
+A estrela azul marca os cristais do Aqueduto e da Cripta. Na Passarela,
+ela indica onde Elara guarda o último cristal. Pressione E junto ao
+portal para atravessar.
+
+Há oito sinos ao todo. As fases 3 e 5 têm dois sinos cada, um antes da
+chama e outro depois. As fases 1, 2, 4 e 6 têm um sino cada.
+Toque cada sino com uma flecha, com a espada ou encostando nele.
+A estrela dourada vira um círculo quando o sino toca. Os sinos são
+opcionais. O portal não permite voltar.
+
+No modo normal, o terceiro, o sexto e o oitavo sino abrem um espaço
+de coração vazio cada um. Sinos e cristais não curam. A vida atual
+é mantida ao atravessar portais.
+
+ESPADA DE OURO
+
+Nos dois modos, o oitavo sino transforma a espada e libera um final especial.
+O dobro de dano vale até o fim da jornada, inclusive nas novas tentativas
+na arena do chefe no modo normal.
+
+                     Inimigos     Chefe
+Espada comum            1           2
+Espada de Ouro          2           4
+
+VIDA E MORTES
+
+No modo normal, há uma chama perto do meio de cada fase de exploração.
+Ao acendê-la pela primeira vez, você recupera até dois corações e marca seu
+retorno. As duas arenas não têm chamas.
+
+Uma queda custa um coração e conta como uma morte. Perder o último coração
+também conta como uma morte. Se isso acontecer numa queda, conta uma vez só.
+Depois de perder toda a vida, pressione Enter para voltar com a vida cheia
+à chama acesa ou ao começo da fase. A contagem de mortes aparece no final.
+No Hardcore, uma única morte encerra a partida.
+
+TRILHA SONORA ORIGINAL
+
+Título       Prelúdio de Véspera       Harpa, sinos, flauta e cordas
+Bosque       A estrada de Lyra         Flauta, harpa e cordas
+Aqueduto     Vozes sob as águas        Violoncelo e sinos em eco
+Torre        A valsa do último sino    Órgão, cravo e o tique-taque da torre
+Carcereiro   Correntes de bronze       Metais, órgão e tambores
+Cripta       Maré de vidro             Harpa, sinos e violoncelo
+Jardim       Rosas de carvão           Cravo e cordas em ritmo marcado
+Passarela    Órbita de Véspera         Flauta, harpa e coro
+Arena        Coroa do Eclipse          Metais, coro e tambores
+Fúria        A fúria da Sombra         Reforços de metais e percussão

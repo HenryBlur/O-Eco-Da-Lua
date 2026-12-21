@@ -1,0 +1,39 @@
+# Compilação e arquivos gerados
+/build/
+/dist/
+[Bb]in/
+[Oo]bj/
+Trilhas/
+*.wav
+*.exe
+*.dll
+*.pdb
+*.zip
+*.7z
+*.log
+*.tmp
+*.dmp
+
+# Preferências locais e editores
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+opcoes.ini
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Credenciais e chaves locais
+.env
+.env.*
+*.pfx
+*.p12
+*.pem
+*.key
+*.snk
+*.secrets.json
+secrets.json
