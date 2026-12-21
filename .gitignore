@@ -1,4 +1,4 @@
-# Compilação e arquivos gerados
+# Arquivos de compilação e temporários
 /build/
 /dist/
 [Bb]in/
