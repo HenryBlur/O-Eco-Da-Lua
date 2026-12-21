@@ -1,3 +1,4 @@
+# Formatos de texto e arquivos binários
 * text=auto eol=lf
 *.cmd text eol=crlf
 *.txt text eol=crlf
