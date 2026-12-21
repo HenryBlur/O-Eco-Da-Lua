@@ -19,6 +19,8 @@ Atravesse **seis regiões** em busca dos **três cristais** que quebram a maldi�
 
 > Ouviu um sino fora do seu alcance? Tente acertá-lo com uma flecha antes de cruzar o portal. A passagem só abre em uma direção.
 
+Jogo Vibecode, IA 80% e 20% Humano
+
 ## Jogar
 
 1. Abra a [última versão](https://github.com/HenryBlur/o-eco-da-lua/releases/latest) e baixe **O-Eco-da-Lua-Windows.exe** em **Assets**.
