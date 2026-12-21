@@ -28,7 +28,7 @@ Atravesse **seis regiões** em busca dos **três cristais** que quebram a maldi�
 
 No modo normal, cada chama recupera até dois corações e marca seu ponto de retorno. No Hardcore, sofrer dano ou cair em um abismo encerra a tentativa.
 
-**A partida dura uma sessão.** Fechar o jogo ou voltar à tela de início encerra a jornada. O volume e a qualidade gráfica ficam salvos.
+Fechar o jogo ou voltar à tela de início encerra a jornada.
 
 ## Controles
 
@@ -58,22 +58,3 @@ Ao tocar o oitavo sino, a espada se transforma em ouro, dobra o dano e abre um f
 O [guia completo](docs/LEIA-ME.txt) traz pistas por região, estratégias para os dois chefes e a lista das músicas.
 
 </details>
-
-## Compilar
-
-No Windows, com o .NET Framework 4.8 instalado, execute na raiz do projeto em um terminal PowerShell ou Prompt de Comando.
-
-```bat
-.\scripts\compilar.cmd
-```
-
-O script usa o compilador C# do .NET Framework para sintetizar dez faixas e incorporá-las ao jogo. Abra `build\O Eco da Lua.exe` quando terminar. A compilação funciona offline.
-
-| Pasta | Conteúdo |
-| :--- | :--- |
-| [src/Jogo](src/Jogo) | Campanha, controles, combate e configurações |
-| [src/Graficos](src/Graficos) | Cenários, personagens, animações, menus e vídeo |
-| [src/Audio](src/Audio) | Partitura, sintetizador, efeitos e reprodução |
-| [assets](assets) | Ícone do aplicativo |
-| [docs](docs) | Banner e guia do jogador |
-| [scripts](scripts) | Compilação para Windows |
