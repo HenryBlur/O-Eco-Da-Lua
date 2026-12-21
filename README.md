@@ -9,7 +9,6 @@
   <a href="https://github.com/HenryBlur/o-eco-da-lua/releases/latest"><strong>↓ Baixar para Windows</strong></a>
   &nbsp; · &nbsp; <a href="#controles">Controles</a>
   &nbsp; · &nbsp; <a href="docs/LEIA-ME.txt">Guia da jornada</a>
-  &nbsp; · &nbsp; <a href="#compilar">Compilar</a>
 </p>
 
 ## O silêncio de Véspera
