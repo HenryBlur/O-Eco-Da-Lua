@@ -19,7 +19,9 @@ Atravesse **seis regiões** em busca dos **três cristais** que quebram a maldi�
 
 > Ouviu um sino fora do seu alcance? Tente acertá-lo com uma flecha antes de cruzar o portal. A passagem só abre em uma direção.
 
-Jogo Vibecode, IA 80% e 20% Humano
+## AVISO
+
+Esse jogo foi feito como um experimento e brincadeira vibecodado com o chat GPT 3.6 astra, é um jogo 80% IA e 20% Humano, se divirta.
 
 ## Jogar
 
