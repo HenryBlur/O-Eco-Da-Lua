@@ -25,8 +25,8 @@ Esse jogo foi feito como um experimento e brincadeira vibecodado com o chat GPT 
 
 ## Jogar
 
-1. Abra a [última versão](https://github.com/HenryBlur/o-eco-da-lua/releases/latest) e baixe **O-Eco-da-Lua-Windows.exe** em **Assets**.
-2. Abra o executável em um PC com Windows e .NET Framework 4.8. A música e os efeitos já estão incluídos.
+1. Abra a [última versão](https://github.com/HenryBlur/o-eco-da-lua/releases/latest) e baixe **O-Eco-da-Lua-Windows.exe**.
+2. Abra o executável em um PC com Windows e .NET Framework 4.8.
 3. Escolha **Iniciar jogo** para começar com cinco corações ou **Modo Hardcore** para tentar chegar ao fim com um único coração.
 
 No modo normal, cada chama recupera até dois corações e marca seu ponto de retorno. No Hardcore, sofrer dano ou cair em um abismo encerra a tentativa.
