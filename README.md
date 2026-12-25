@@ -21,7 +21,7 @@ Atravesse **seis regiões** em busca dos **três cristais** que quebram a maldi�
 
 ## AVISO
 
-Esse jogo foi feito como um experimento e brincadeira vibecodado com o chat GPT 3.6 astra, é um jogo 80% IA e 20% humano, se divirta.
+Esse jogo foi feito como um experimento e brincadeira vibecodado com o Chat GPT 3.6 astra, é um jogo 80% IA e 20% humano, se divirta.
 
 ## Jogar
 
